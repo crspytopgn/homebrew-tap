@@ -1,6 +1,6 @@
 cask "opensgolf" do
-  version "0.9.12"
-  sha256 "077eac4f29a6d427d724294bb98c0f8c7e1288d5f119794fcdb5b9821a1b43f9"
+  version "0.9.13"
+  sha256 "3a1a6d5e43c3df510e5d1f0bf8e1f2d4786c03e4c26e04539f2dda950b9c41f0"
 
   url "https://github.com/crspytopgn/opensgolf/releases/download/v#{version}/opensgolf-macos.zip"
   name "OpenSGolf"
